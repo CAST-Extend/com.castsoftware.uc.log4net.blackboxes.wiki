@@ -20,7 +20,7 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This extension provides a blackbox file defining logging methods as target for **CWE-117: Avoid Log forging vulnerabilities** as well as for link resolution inside the .NET analyzer.
+This extension provides a blackbox file defining logging methods as target for **CWE-117: Avoid Log forging vulnerabilities** as well as for C/S link resolution inside the .NET analyzer.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
@@ -29,6 +29,7 @@ When your .NET application uses Log4net to write to log files.
 How can one notice such a configuration is required ?
 When a Log4net method is listed in the .Net analysis log :    
 
+log extract TOBE
    
 
 List of supported libraries and classes (partial support) for the last release :    
@@ -115,7 +116,7 @@ none
 
 ## Version 2.1.0 Release Notes
 * Initial publication, after several private tests
-*  Defines XX target methods for LogForging
+*  Defines 10 target methods for LogForging : Debug x2, Error x2, Fatal x2, Info x2, Warn x2.
 
 ## Version 2.1.1 Release Notes
 * future release, based on feedback of previous ones
