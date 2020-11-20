@@ -116,8 +116,11 @@ none
 
 ## Version 2.1.0 Release Notes
 * Initial publication, after several private tests
-*  Defines 10 target methods for LogForging : Debug x2, Error x2, Fatal x2, Info x2, Warn x2.
+* Defines 10 target methods for LogForging : Debug x2, Error x2, Fatal x2, Info x2, Warn x2.
 
-## Version 2.1.1 Release Notes
+## Version 2.2.0 Release Notes
+* Fixed all 10 Log.write definitions with addition of a returnType and removal of the last collection   
+
+## Version 2.3.0 Release Notes
 * future release, based on feedback of previous ones
 
